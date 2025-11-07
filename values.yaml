@@ -1,0 +1,19 @@
+# Minimal values focusing on UI ingress; defaults handle Postgres/Temporal/NFS for a demo.
+
+olakeUI:
+  ingress:
+    enabled: true
+    className: "nginx"
+    hosts:
+      - host: <ip>:8000     # CHANGE after apply
+        paths:
+          - path: /
+            pathType: Prefix
+
+# (Optional) change the default admin later using a Secret as per docs
+# olakeUI:
+#   initUser:
+#     existingSecret: "olake-admin-credentials"
+#     secretKeys:
+#       username: "username"
+#       password: "password"

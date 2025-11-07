@@ -1,0 +1,6 @@
+# never ship secrets/keys/state
+keys/
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
